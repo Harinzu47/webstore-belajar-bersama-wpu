@@ -1,0 +1,35 @@
+<?php
+
+namespace App\Models;
+
+use App\States\SalesOrder\SalesorderState;
+use Illuminate\Database\Eloquent\Model;
+use Illuminate\Database\Eloquent\Relations\HasMany;
+use Spatie\ModelStates\HasStates;
+use Spatie\Activitylog\Traits\LogsActivity;
+use Spatie\Activitylog\LogOptions;
+
+class SalesOrder extends Model
+{
+    use HasStates, LogsActivity;
+
+    protected $with = ['items'];
+
+    protected $casts = [
+        'status' => SalesorderState::class,
+        'payment_payload' => 'json',
+        'due_date_at' => 'datetime',
+    ];
+
+    public function items() : HasMany
+    {
+        return $this->hasMany(SalesOrderItem::class);
+    }
+
+    public function getActivitylogOptions(): LogOptions
+    {
+        return LogOptions::defaults()
+            ->logOnly(['status', 'total']);
+            // Chain fluent methods for configuration options
+    }
+}

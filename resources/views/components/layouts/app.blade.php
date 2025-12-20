@@ -3,6 +3,10 @@
 
 <head>
     <meta charset="utf-8">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>
@@ -16,7 +20,7 @@
     @stack('head')
 </head>
 
-<body>
+<body class="bg-primary-50 text-gray-900 dark:bg-neutral-900 dark:text-gray-100">
     <x-navigation />
     <x-alert />
 

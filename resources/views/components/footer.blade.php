@@ -1,12 +1,12 @@
 <!-- ========== FOOTER ========== -->
-<footer class="w-full mt-auto bg-gray-900 dark:bg-neutral-950">
+<footer class="w-full mt-auto bg-primary-950 dark:bg-neutral-950">
     <div class="mt-auto w-full max-w-[85rem] py-10 px-4 sm:px-6 lg:px-8 lg:pt-20 mx-auto">
         <!-- Grid -->
         <div class="grid grid-cols-2 gap-6 md:grid-cols-3 lg:grid-cols-3">
             <div class="col-span-full lg:col-span-1">
                 <a class="flex-none text-xl font-semibold text-white focus:outline-hidden focus:opacity-80" href="#"
                     aria-label="Brand">Brand</a>
-                <div class="my-5 text-gray-500 ">
+                <div class="my-5 text-primary-100/80 ">
                     Lorem ipsum dolor sit amet consectetur adipisicing elit. Asperiores mollitia distinctio,
                     doloribus,
                     molestias numquam voluptatibus explicabo vel deserunt voluptates, quod minus itaque dolore in

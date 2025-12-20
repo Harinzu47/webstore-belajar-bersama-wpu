@@ -13,6 +13,29 @@
 @source '../**/*.js';
 
 @theme {
-    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
-        'Segoe UI Symbol', 'Noto Color Emoji';
+    --font-sans: 'Outfit', sans-serif;
+    
+    --color-gray-50: #fdf2f8; 
+    --color-gray-100: #fce7f3;
+    --color-gray-200: #fbcfe8;
+    --color-gray-300: #f9a8d4;
+    --color-gray-400: #f472b6;
+    --color-gray-500: #ec4899;
+    --color-gray-600: #db2777;
+    --color-gray-700: #be185d;
+    --color-gray-800: #9d174d;
+    --color-gray-900: #831843;
+    --color-gray-950: #500724;
+
+    --color-primary-50: #fdf2f9;
+    --color-primary-100: #fce7f6;
+    --color-primary-200: #fad0eb;
+    --color-primary-300: #f7a8d7;
+    --color-primary-400: #f273be;
+    --color-primary-500: #e60071;
+    --color-primary-600: #c90062;
+    --color-primary-700: #a50051;
+    --color-primary-800: #890246;
+    --color-primary-900: #73063e;
+    --color-primary-950: #460023;
 }
